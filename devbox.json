@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.17.2/.schema/devbox.schema.json",
+  "packages": [
+    "neovim@latest",
+    "tmux@latest",
+    "uv@latest",
+    "gh@latest",
+    "nodejs@latest",
+    "direnv@latest",
+    "git@latest",
+    "fzf@latest",
+    "luarocks@latest",
+    "curl@latest",
+    "wget@latest",
+    "jq@latest",
+    "universal-ctags@latest",
+    "xsel@latest",
+    "xclip@latest",
+    "ripgrep@latest",
+    "cmake@latest",
+    "gcc@latest",
+    "unzip@latest",
+    "libwebp@latest",
+    "gnumake@latest",
+    "tree-sitter@latest",
+    "lua@latest"
+  ],
+  "shell": {
+    "init_hook": [
+      "echo 'Welcome to devbox!' > /dev/null"
+    ],
+    "scripts": {
+      "test": [
+        "echo \"Error: no test specified\" && exit 1"
+      ]
+    }
+  }
+}
